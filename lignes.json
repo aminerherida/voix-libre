@@ -1,13 +1,23 @@
-{"nar":{"01":"Dans ma ville, quand tu mens, une lumière s'éteint dans ta maison. La mienne était presque noire. Et moi, je ne mentais jamais.",
-"02":"Les voisins disaient : « Chez eux, il y a un menteur. »",
-"03":"On n'était que deux. Maman et moi. Alors un soir, je l'ai surveillée.",
-"04":"Il restait trois lumières. Elle a posé une seule assiette sur la table. La mienne.",
-"05a":"Et toi, maman ?","05c":"Une lumière s'est éteinte.",
-"06a":"Tu es fatiguée ?","06c":"Une autre s'est éteinte.",
-"07":"J'ai regardé toutes ces lampes mortes. Et j'ai compris. Chacune, c'était un jour où elle s'était privée pour moi.",
-"08":"Alors j'ai poussé mon assiette vers elle. Et pour la première fois de ma vie, j'ai menti. « J'ai pas faim, maman. Mange. »",
-"09":"La dernière lumière s'est éteinte. On était dans le noir, tous les deux.",
-"10a":"Elle m'a serré très fort. Elle a murmuré :",
-"11":"Et ça, c'était tellement vrai que toute la maison s'est rallumée.",
-"12":"Dans ma ville, quand tu mens, une lumière s'éteint. Mais parfois, les mensonges de ta maman, c'est sa façon de te dire je t'aime."},
-"mam":{"05b":"Moi, j'ai déjà mangé.","06b":"Mais non, mon cœur.","10b":"Je t'aime."}}
+{
+ "nar": {
+  "01": "Dans ma ville, quand tu mens, une lumière s'éteint dans ta maison. La mienne était presque noire. Et moi, je ne mentais jamais.",
+  "02": "Les voisins disaient : « Chez eux, il y a un menteur. »",
+  "03": "On n'était que deux. Maman et moi. Alors un soir, je l'ai surveillée.",
+  "04": "Il restait trois lumières. Elle a posé une seule assiette sur la table. La mienne.",
+  "05a": "Et toi, maman ?",
+  "05c": "Et juste derrière elle, une lumière s'est éteinte.",
+  "06a": "Tu es fatiguée ?",
+  "06c": "Et une autre lumière s'est éteinte.",
+  "07": "J'ai regardé toutes ces lampes mortes. Et j'ai compris. Chacune, c'était un jour où elle s'était privée pour moi.",
+  "08": "Alors j'ai poussé mon assiette vers elle. Et pour la première fois de ma vie, j'ai menti. « J'ai pas faim, maman. Mange. »",
+  "09": "La dernière lumière s'est éteinte. On était dans le noir, tous les deux.",
+  "10a": "Elle m'a serré très fort. Elle a murmuré :",
+  "11": "Et ça, c'était tellement vrai que toute la maison s'est rallumée.",
+  "12": "Dans ma ville, quand tu mens, une lumière s'éteint. Mais parfois, les mensonges de ta maman, c'est sa façon de te dire je t'aime."
+ },
+ "mam": {
+  "05b": "Moi, j'ai déjà mangé.",
+  "06b": "Mais non, mon cœur.",
+  "10b": "Je t'aime."
+ }
+}
